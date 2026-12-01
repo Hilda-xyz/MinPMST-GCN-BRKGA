@@ -1,4 +1,4 @@
-# MinPMST source code
+# MinPMST code and benchmark results
 
 This repository contains the Python source code for the computational framework developed for the Euclidean Minimum Spanning Tree with a Perfect Matching (MinPMST) problem. The framework combines a distance-weighted graph convolutional network (DW-GCN), a biased random-key genetic algorithm (BRKGA), and a match--contract--connect decoder.
 
@@ -105,4 +105,10 @@ step3_main_ai.py / step3_large_scale.py / step4_visualize_gnn.py
 
 The reported experiments used Python 3.11.14, Gurobi 12.0.2, PyTorch 2.10.0, PyTorch Geometric 2.7.0, NetworkX 3.5, NumPy, pandas, and Matplotlib. Exact optimization requires a valid Gurobi license.
 
-Only source code is included in this repository. Generated datasets, trained checkpoints, and experimental outputs are created locally when the scripts are run.
+## Released experiment files
+
+- [Training artifacts](artifacts/) contain the DW-GCN checkpoint used for both benchmarks, the training history, and the training summary. To rebuild the training dataset, run Step 1.
+- [Small-scale benchmark](experiment_results/small_300/) contains the recorded configuration, results for 1,800 instances, and aggregate and pairwise summaries.
+- [Medium-scale benchmark](experiment_results/large_paired_30_40_50/) contains the recorded configuration, results for 90 paired instances, an aggregate summary, and per-pair solution records. The file `solutions/N50_rep20.json` is the example used in Figure 8.
+
+Paths in the released JSON files are relative to the repository root. The `Pure_*` columns denote the unguided BRKGA baseline. Use the `--summarize-only` commands above to recreate summaries and plots from the recorded results.

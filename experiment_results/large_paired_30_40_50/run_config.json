@@ -1,0 +1,24 @@
+{
+  "experiment": "paired medium-scale Pure-BRKGA versus GCN-BRKGA",
+  "sizes": [
+    30,
+    40,
+    50
+  ],
+  "replicates_per_size": 30,
+  "master_seed": 20260901,
+  "distance_scale": 10,
+  "model_path": "artifacts/gnn_model.pth",
+  "model_sha256": "8345835ed051401e63dcbc3716fdc9196fbef6f9fb26950e7ab6996604962e74",
+  "milp": "not run",
+  "paired_design": "same graph and same BRKGA seed for both methods",
+  "brkga": {
+    "population_size": 100,
+    "generations": 80,
+    "elite_fraction": 0.3,
+    "mutant_probability": 0.2,
+    "elite_inheritance_probability": 0.7,
+    "prior_noise_ratio": 0.3,
+    "decoder_bias": 2.0
+  }
+}

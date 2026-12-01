@@ -1,0 +1,27 @@
+{
+  "experiment": "small-scale exact benchmark",
+  "sizes": [
+    10,
+    12,
+    14,
+    16,
+    18,
+    20
+  ],
+  "replicates_per_size": 300,
+  "master_seed": 20260831,
+  "milp_time_limit_seconds": 120.0,
+  "distance_scale": 10,
+  "distance_normalizer": 1500.0,
+  "model_path": "artifacts/gnn_model.pth",
+  "model_sha256": "8345835ed051401e63dcbc3716fdc9196fbef6f9fb26950e7ab6996604962e74",
+  "brkga": {
+    "population_size": 100,
+    "generations": 80,
+    "elite_fraction": 0.3,
+    "mutant_probability": 0.2,
+    "elite_inheritance_probability": 0.7,
+    "prior_noise_ratio": 0.3,
+    "decoder_bias": 2.0
+  }
+}
